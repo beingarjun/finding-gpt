@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>FindingGPT | Search Support</title>
+<meta name="description" content="Organize observations, open official device lookup, and compare public map routes.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="brand-icon" aria-hidden="true">◎</span><span>FindingGPT</span></div><span class="top-label">Search support workspace</span></header>
+<main>
+<div class="hero"><p class="eyebrow">CASE WORKSPACE</p><h1>Organize information for a search</h1><p>Review the latest verified information, preserve firsthand observations, and share them with the investigating agency.</p></div>
+<aside class="urgent"><strong>Training workspace</strong><span>Use fictional observations and sample files only.</span></aside>
+<nav aria-label="Workspace sections">
+<button type="button" data-tab="case" aria-controls="case" aria-current="true">Sample case</button>
+<button type="button" data-tab="intake" aria-controls="intake">Evidence intake</button>
+<button type="button" data-tab="device" aria-controls="device">Find a device</button>
+<button type="button" data-tab="training" aria-controls="training">Training simulator</button>
+</nav>
+<section id="case" aria-labelledby="case-title">
+<div class="grid">
+<article class="card"><p class="eyebrow">FICTIONAL CASE TIMELINE</p><h2 id="case-title">Training case 001</h2><p class="muted">Use the public landmarks in the map panel to practice opening routes. Case events below are synthetic.</p>
+<dl class="timeline"><div><dt>8:10 p.m.</dt><dd>A training participant was observed near a public entrance.</dd></div><div><dt>8:30 p.m.</dt><dd>The exercise controller requested a source review.</dd></div><div><dt>Evidence status</dt><dd>The initial observation requires independent verification.</dd></div></dl></article>
+<article class="card"><p class="eyebrow">PUBLIC MAPS</p><h2>Explore public landmarks</h2><p class="muted">Directions show the current public routes. Satellite imagery shows terrain and access paths at the time it was captured.</p>
+<label for="destination">Destination</label><select id="destination"><option>Boston Public Garden</option><option>Boston Common</option></select>
+<label for="map-mode">Travel mode</label><select id="map-mode"><option value="walking">Walking</option><option value="driving">Driving</option></select>
+<div class="actions"><a class="btn primary" id="directions" target="_blank" rel="noopener">Google directions ↗</a><a class="btn" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=42.3551%2C-71.0657&amp;zoom=14&amp;basemap=satellite" target="_blank" rel="noopener">Satellite view ↗</a></div>
+<details><summary>Use Ask Maps in Google Maps</summary><p id="ask-text"></p><button type="button" class="btn" data-copy="ask-text">Copy Ask Maps prompt</button><p class="copy-status" role="status"></p></details>
+</article>
+</div>
+</section>
+<section id="intake" aria-labelledby="intake-title" hidden>
+<div class="grid">
+<article class="card"><p class="eyebrow">LOCAL EVIDENCE INTAKE</p><h2 id="intake-title">Add a firsthand observation</h2><p class="muted">Photos and notes stay on this page until you reload or clear it. Use originals you’re authorized to share. Send them directly to the investigating agency.</p>
+<form id="evidence-form">
+<label for="images">Last known photos</label><input id="images" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple>
+<p class="small" id="image-status" role="status"></p><div id="photos" class="photos"></div>
+<label for="case-import">Import case JSON <span class="muted">(optional)</span></label><input id="case-import" type="file" accept=".json,application/json">
+<p class="small" id="import-status" role="status"></p><pre id="import-preview" hidden></pre>
+<label for="observation-time">Observation time and time zone</label><input id="observation-time" maxlength="100" placeholder="Nov 2, 9:45 p.m. ET">
+<label for="observation-place">Observed public area</label><input id="observation-place" maxlength="180" placeholder="Street, station, or landmark">
+<label for="observation">What did you observe firsthand?</label><textarea id="observation" rows="4" required maxlength="2500"></textarea>
+<div class="actions"><button class="btn primary">Draft a tip</button><button type="reset" class="btn">Clear intake</button></div>
+</form>
+</article>
+<article class="card"><p class="eyebrow">AGENCY HANDOFF</p><h2>Tip draft</h2><p class="muted">Review and share this with the investigating agency. A timestamp or location from a device service should go directly to police.</p>
+<pre id="tip-text">Your tip will appear here.</pre><button class="btn" data-copy="tip-text" id="copy-tip" type="button" disabled>Copy tip</button><p class="copy-status" role="status"></p>
+</article>
+</div>
+</section>
+<section id="device" aria-labelledby="device-title" hidden>
+<article class="card"><p class="eyebrow">AUTHORIZED DEVICE LOOKUP</p><h2 id="device-title">Open the device’s official service</h2><p>Use an account that owns the device or already has access through the provider’s sharing settings. The provider handles sign-in and shows any available device location.</p>
+<div class="provider-grid">
+<div><h3>Android &amp; Wear OS</h3><p>Google Find Hub may show a recent location when the device was set up to be found.</p><a class="btn primary" href="https://android.com/find" target="_blank" rel="noopener">Open Google Find Hub ↗</a></div>
+<div><h3>iPhone &amp; Apple Watch</h3><p>Use Apple Find My or Find Devices. Availability depends on setup, sharing, and the device’s last report.</p><a class="btn primary" href="https://www.icloud.com/find" target="_blank" rel="noopener">Open Apple Find Devices ↗</a></div>
+</div>
+<p>If you already see a location, share the provider, displayed location, timestamp, and any accuracy radius directly with the investigating agency. A location describes the device at that time.</p><p class="muted small">A phone number, IP address, MAC address, or IMEI cannot provide a public live location. Police can assess requests to the carrier or platform for available records.</p>
+</article>
+</section>
+<section id="training" aria-labelledby="training-title" hidden>
+<div class="grid">
+<article class="card"><p class="eyebrow">FICTIONAL TABLETOP EXERCISE</p><h2 id="training-title">Explore search scenarios</h2><p class="muted">The exercise uses fictional places and route times. It is separate from the sample case.</p>
+<label for="scenario">Scenario</label><select id="scenario"><option value="walking">Continued on foot</option><option value="vehicle">Travelled by vehicle</option><option value="abduction">Possible abduction</option></select>
+<label for="elapsed">Elapsed minutes from last sighting</label><input id="elapsed" type="number" value="20" min="1" max="180" step="1">
+<div class="checks">
+<label><input type="checkbox" id="vehicle-evidence"> Verified vehicle movement</label>
+<label><input type="checkbox" id="threat-evidence"> Verified threat or evidence of force</label>
+</div>
+<p class="small muted">The model assumes immediate departure with no stops. Reachability describes what fits the time window.</p>
+</article>
+<article class="card"><p class="eyebrow">SCENARIO OUTPUT</p><h2>Search planning brief</h2><p id="brief" role="status"></p>
+<table><thead><tr><th scope="col">Fictional landmark</th><th scope="col">Travel time</th><th scope="col">Reachability</th></tr></thead><tbody id="route-results"></tbody></table>
+<div class="actions"><button class="btn" data-copy="gpt-prompt" type="button">Copy training prompt</button><a class="btn" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a></div><pre id="gpt-prompt" hidden></pre><p class="copy-status" role="status"></p>
+</article>
+</div>
+</section>
+<footer>For search planning and information handoff. Always use the investigating agency’s current instructions.</footer>
+</main>
+</body>
+</html>

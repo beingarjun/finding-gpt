@@ -1,0 +1,10 @@
+{
+  "case_id": "TRAINING-001",
+  "person": "Fictional participant",
+  "last_seen": "2026-11-02T21:45:00-05:00",
+  "area": "Training starting point",
+  "observations": [
+    {"claim": "Participant left the training starting point.", "source": "Exercise facilitator", "status": "confirmed in exercise"},
+    {"claim": "A vehicle was seen nearby.", "source": "Fictional witness", "status": "unverified"}
+  ]
+}
