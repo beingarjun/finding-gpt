@@ -29,3 +29,21 @@ Visit http://127.0.0.1:8000.
 | `.github/workflows/check.yml` | Public-sample checks on pushes and pull requests |
 
 The current prototype implements a local training workflow. The enterprise design proposes authenticated case management, evidence custody, review and export, and agency-approved integrations. Production use requires validation with participating agencies.
+
+## Help build FindingGPT
+
+We’re building search-support tools that help authorized teams organize observations, verify sources, and prepare usable handoffs for missing-person searches. Developers, accessibility testers, technical writers, and search-and-rescue practitioners can help improve those workflows.
+
+- Browse [starter issues](https://github.com/beingarjun/finding-gpt/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and follow the [contribution guide](CONTRIBUTING.md).
+- Use fictional data in public contributions. Send firsthand information about a real case directly to the investigating agency.
+- Review the [community code of conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+FindingGPT's code and included documentation are available under the [Apache License 2.0](LICENSE).
+
+## Ownership and access
+
+**Arjun Malarmannan owns and maintains FindingGPT.** Anyone can propose code, documentation, and tests through GitHub. Arjun retains final authority over merges, releases, and project direction.
+
+In a future agency deployment, critical operational access is reserved for authorized law-enforcement personnel. This includes real case records, evidence, precise or device-derived location, case exports, and operational audit records. Agency administrators verify identities, grant case-specific roles, and revoke access when it is no longer needed. GitHub contributor and project owner status confer no operational access. The public prototype uses synthetic cases.

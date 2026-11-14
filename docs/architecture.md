@@ -57,3 +57,7 @@ Proposed initial service targets for load testing are 99.9% monthly API availabi
 Use agency SSO with MFA enforced upstream and role provisioning managed by agency administrators. Intake workers create drafts, investigators verify entries on assigned cases, supervisors approve external export, and auditors get read-only event access. Test denied access as part of every workflow. Apply agency-specific retention and legal holds before deleting originals, exports or backups.
 
 Any generated brief should cite evidence identifiers, flag uncertainty, and remain editable by a reviewer. Device platforms remain external unless a formal authorized integration exists. Maps show public geography or approved coordinates with explicit assumptions and provenance.
+
+### Trust boundary for critical operations
+
+Require verified law-enforcement affiliation and active agency membership before assigning critical roles. Require explicit case assignment for records, evidence, precise locations and case exports. Agency administrators grant and revoke these roles. Use separate identities and environments for open-source development and agency operations. The project owner, contributors, external partners and support staff receive no critical access through those roles. For production support, use redacted telemetry and synthetic reproductions. Test denials for non-law-enforcement identities, revoked assignments, cross-agency requests and export jobs.
