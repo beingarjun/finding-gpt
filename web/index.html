@@ -14,11 +14,11 @@
 <main>
 <div class="hero"><p class="eyebrow">CASE WORKSPACE</p><h1>Organize information for a search</h1><p>Review the latest verified information, preserve firsthand observations, and share them with the investigating agency.</p></div>
 <aside class="urgent"><strong>Training workspace</strong><span>Use fictional observations and sample files only.</span></aside>
-<nav aria-label="Workspace sections">
-<button type="button" data-tab="case" aria-controls="case" aria-current="true">Sample case</button>
-<button type="button" data-tab="intake" aria-controls="intake">Evidence intake</button>
-<button type="button" data-tab="device" aria-controls="device">Find a device</button>
-<button type="button" data-tab="training" aria-controls="training">Training simulator</button>
+<nav aria-label="Workspace sections" role="tablist">
+<button type="button" role="tab" id="tab-case" data-tab="case" aria-controls="case" aria-selected="true" tabindex="0">Sample case</button>
+<button type="button" role="tab" id="tab-intake" data-tab="intake" aria-controls="intake" aria-selected="false" tabindex="-1">Evidence intake</button>
+<button type="button" role="tab" id="tab-device" data-tab="device" aria-controls="device" aria-selected="false" tabindex="-1">Find a device</button>
+<button type="button" role="tab" id="tab-training" data-tab="training" aria-controls="training" aria-selected="false" tabindex="-1">Training simulator</button>
 </nav>
 <section id="case" aria-labelledby="case-title">
 <div class="grid">
