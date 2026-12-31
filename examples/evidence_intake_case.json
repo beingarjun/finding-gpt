@@ -1,0 +1,28 @@
+{
+  "case_id": "TRAINING-002",
+  "person": "Fictional participant Jordan Lee",
+  "last_seen": "2026-11-14T18:20:00-05:00",
+  "area": "Training transit plaza (fictional)",
+  "observations": [
+    {
+      "claim": "Participant left the training transit plaza on foot heading east.",
+      "source": "Exercise facilitator (on site)",
+      "status": "firsthand"
+    },
+    {
+      "claim": "Participant was carrying a blue backpack with a white patch.",
+      "source": "Volunteer observer (on site)",
+      "status": "firsthand"
+    },
+    {
+      "claim": "A dark sedan stopped near the plaza around the same time.",
+      "source": "Social media post (anonymous)",
+      "status": "unverified"
+    },
+    {
+      "claim": "Participant may have boarded a northbound bus.",
+      "source": "Secondhand report from a bystander",
+      "status": "unverified"
+    }
+  ]
+}
